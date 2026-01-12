@@ -64,11 +64,7 @@ public class Employee {
     @Override
     public String toString(){
         return "Employee {" +
-                "id = " + id +
-                ", fullName = '" + fullName +
-                ", department = " + department +
-                ", salary = " + salary +
-                '}';
+                "id = " + id + ", fullName = '" + fullName + ", department = " + department + ", salary = " + salary + '}';
     }
 
 }
